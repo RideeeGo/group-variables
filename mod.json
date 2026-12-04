@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "rideeego.group-variables",
+  "name": "Group Variables",
+  "version": "1.0.7",
+  "developer": "RideeeGo",
+  "description": "Generate vanilla Spawn remap circuits in the Geometry Dash editor."
+}
